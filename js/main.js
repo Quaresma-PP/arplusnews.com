@@ -7,9 +7,9 @@
   // LINKS DE CHECKOUT: cole aqui o link completo de cada kit (ex.: "https://pagamentosprotegidos.com/checkout/123456:1").
   // Enquanto estiver vazio, o botão só leva para a seção de ofertas. As UTMs da página são repassadas ao checkout.
   var CHECKOUT = {
-    "1": "",
-    "2": "",
-    "3": ""
+    "1": "https://armax.mycartpanda.com/checkout/215193761:1",
+    "2": "https://armax.mycartpanda.com/checkout/215193762:1",
+    "3": "https://armax.mycartpanda.com/checkout/215193763:1"
   };
   var btn = document.getElementById("btn-comprar");
   function kitAtual() {
